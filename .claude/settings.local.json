@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pnpm install:*)",
+      "Bash(npm install)",
+      "Bash(npm install:*)",
+      "Bash(npm run dev:*)",
+      "Bash(npx next:*)",
+      "Bash(dir /c/Users/Eleve/Desktop/presentation/public/images_presentation/freaky)",
+      "Bash(find:*)",
+      "Bash(for dir in nagasaki URSS Craco freaky)",
+      "Bash(do echo \"=== $dir ===\")",
+      "Bash(ls:*)",
+      "Bash(done)",
+      "Read(//c/Users/Eleve/Desktop/**)",
+      "Bash(for:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

@@ -1,0 +1,54 @@
+[
+  {
+    "slug": "island-of-the-dolls",
+    "name": "The Island of the Dolls (Mexico)",
+    "country": "Mexico",
+    "coords": { "lat": 19.275, "lng": -99.105 },
+    "onSlide": [
+      "Dolls hanging from trees",
+      "Legend of a drowned girl",
+      "Creepy yet absurd"
+    ],
+    "imageAlt": "Weathered dolls hanging from trees on a canal island near Mexico City",
+    "galleryKey": "freaky"
+  },
+  {
+    "slug": "craco",
+    "name": "Craco (Italy)",
+    "country": "Italy",
+    "coords": { "lat": 40.378, "lng": 16.441 },
+    "onSlide": [
+      "Medieval ghost town",
+      "Abandoned after landslides",
+      "Silent ruins"
+    ],
+    "imageAlt": "Ruined medieval hilltop town of Craco under a blue sky",
+    "galleryKey": "Craco"
+  },
+  {
+    "slug": "hashima",
+    "name": "Hashima Island (Japan)",
+    "country": "Japan",
+    "coords": { "lat": 32.627, "lng": 129.738 },
+    "onSlide": [
+      "Battleship Island",
+      "Once full of miners",
+      "Post-apocalyptic ruins"
+    ],
+    "imageAlt": "Concrete ruins of Hashima Island surrounded by sea",
+    "galleryKey": "nagasaki"
+  },
+  {
+    "slug": "pyramiden",
+    "name": "Pyramiden (Svalbard, Norway)",
+    "country": "Norway",
+    "coords": { "lat": 78.655, "lng": 16.350 },
+    "onSlide": [
+      "Soviet Arctic town",
+      "Statue of Lenin",
+      "Frozen in time"
+    ],
+    "imageAlt": "Abandoned Soviet buildings and a Lenin statue in snowy Pyramiden",
+    "galleryKey": "URSS"
+  }
+]
